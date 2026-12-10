@@ -1,0 +1,17 @@
+# Raw data files containing personal information (PDPA)
+*.csv
+*.xlsx
+*.xls
+
+# Temporary / duplicate / external reference files
+*.check
+*.bak
+krootor_3724.html
+
+# Python / OS / Editor
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
